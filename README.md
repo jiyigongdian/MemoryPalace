@@ -8,3 +8,7 @@ Android application: Memory Palace APP
 借助AI生成的网站：www.memorychina.com
 
 内容：本APP下载、记忆法教程、多个最强大脑选手录制的视频教程下载
+
+抖音、快手、小红书号：记忆宫殿APP
+
+也许下一个记忆大师就是你，也许下一个参加最强大脑的就不是你
