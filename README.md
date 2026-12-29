@@ -8,7 +8,9 @@ Android application: Memory Palace APP
 
 # 我的网站：
 www.memorychina.com
+
 （借助AI生成的网站）
+
 内容：本APP下载、记忆法教程、多个最强大脑选手录制的视频教程下载
 
 # 我写的书：
