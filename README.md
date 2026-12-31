@@ -13,7 +13,7 @@ World Memory Championships
 
 在releases可下载
 
-或在华为应用市场有下载
+或通过华为应用市场下载
 https://appgallery.huawei.com/app/C100066173
 
 或通过网盘下载
